@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DoenaSoftNugetUpdater": {
+      "commandName": "Project",
+      "commandLineArgs": "--update c:\\ws-git"
+    }
+  }
+}
